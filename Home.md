@@ -4,6 +4,8 @@
 
 <a href="https://github.com/Kaspar94/TVL/wiki/Projekti-visioon">Projekti visioon</a>
 
+<a href="https://github.com/Kaspar94/TVL/wiki/Projektiplaan">Projektiplaan</a>
+
 ## Nõuded ##
 <a href="https://github.com/Kaspar94/TVL/wiki/Funktsionaalsed-nõuded">Funktsionaalsed nõuded</a>
 
