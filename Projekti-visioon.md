@@ -28,3 +28,7 @@ Süsteemi hakkavad kasutama kliendid, kes tahavad tagastada saadetist läbi Omni
 ### Missugune süsteem hakkab TVL olema? ###
 
 TVL süsteem hakkab olema veebirakendus, millel on ka API funktsionaalsus. ( Omniva andmebaasile andmete saatmiseks )
+
+### Kliendi poolt saadetud skeem, kuidas hakkaks välja nägema rakenduse _workflow_ ###
+
+![](https://ibb.co/c4UNb5)
