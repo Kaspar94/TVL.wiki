@@ -31,4 +31,4 @@ TVL süsteem hakkab olema veebirakendus, millel on ka API funktsionaalsus. ( Omn
 
 ### Kliendi poolt saadetud skeem, kuidas hakkaks välja nägema rakenduse _workflow_ ###
 
-![](https://ibb.co/c4UNb5)
+<img src="https://image.ibb.co/jPJFw5/WINWORD_2017_09_17_16_42_54.png">
