@@ -36,7 +36,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 
 ## Skoop ##
 
-### Iteratsioon 1 ###
+### Iteratsioon 1 (08.09.17- 25.09.17) ###
 1. Kliendiga on jõutud ühisele arusaamale, mis kursuse jooksul valmib.
 2. Osade vaadete _mockup_'id on valmis
 3. Valmis on projektiplaan, esialgsed funktsionaalsed ja mittefunktsionaalsed nõuded ning osad use case'id.
@@ -44,7 +44,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 5. CI on ülesse sätitud
 6. Andmebaas on ülesse sätitud
 
-### Iteratsioon 2 ###
+### Iteratsioon 2 (26.09.17-16.10.17) ###
 1. Muudatuste nimekiri
 2. Kõik vajalikud mock-up'id
 3. Äriklientide andmemudel
@@ -59,7 +59,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 12. Eristada kliendi ja admin osapooled.
 13. Bug'ide parandused
 
-### Iteratsioon 3 ###
+### Iteratsioon 3 (17.10.17- 13.11.17) ###
 1. Muudatuste nimekiri
 2. Automaattestid
 3. Äriklientide soovituse autocomplete
@@ -70,7 +70,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 8. Bug'ide parandused
 9. Keele valiku seade
 
-### Iteratsioon 4 ### 
+### Iteratsioon 4 (14.11.17 - 11.12.17) ### 
 1. Muudatuste nimekiri
 2. Võimalikud _nice-to-have_ funktsionaalsused
 3. Bug'ide parandused
