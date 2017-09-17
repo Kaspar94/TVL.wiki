@@ -1,6 +1,6 @@
 # Funktsionaalsed nõuded #
 
-Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõueded.
+Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 
 ### Kasutajaliidesele (kliendi) nõuded ###
 
