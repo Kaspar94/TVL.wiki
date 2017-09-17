@@ -19,3 +19,16 @@ Enne iteratsiooni lõppu näitame kliendile iteratsiooni jooksul tehtud tööd. 
 ### Kuidas veendume, et klient on lahenduse ettepanekuga nõus? ###
 Räägime kliendiga lahenduse läbi ning veendume, et nad on lahendusega nõus. Vajadusel arutame lahenduse üle ning arutame ja/või kuulame kliendi ettepanekuid/arvamusi.
 
+### Kuidas me tiimisiseselt lahendusi ehitame (kes määrab ülesandeid, kes implementeerib, kas teste kirjutatakse jne) ###
+* Projektijuht - näeb, mis suunas projekt liikumas on ning vastavalt olukorrale prioritiseerib ülesandeid edasi
+* Analüütik - vajadusel, kui näeb, et midagi vajaks juurde implementeerida või midagi on puudu, määrab analüütik ülesande ning suunab projektijuhile, kes selle edasi saadab vastavale isikule
+NB! Tiimi liige, kellele ülesanne on antud vastutab täielikult ülesande valmissaamise eest.
+
+### Millal otsustame, et lahendus on väärt kliendile üle andmiseks? ###
+Kui kõik iteratsiooni ülesanded on täidetud ning üle kontrollitud testija poolt.
+
+### Kuidas me kliendilt tagasisidet saame? ### 
+Kliendile saadame 2-3 päeva enne skype koosolekut tehtud tööd ning palume skype koosolekuks saada tagasisidet tehtud tööde kohta.
+
+### Mis on meie definitsioon "valmis lahendusest"? ###
+Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning testija poolt kinnitatud, et täidetud ülesande funktsionaalsus vastab analüüsile.
