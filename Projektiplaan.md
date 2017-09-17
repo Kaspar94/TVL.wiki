@@ -32,3 +32,12 @@ Kliendile saadame 2-3 päeva enne skype koosolekut tehtud tööd ning palume sky
 
 ### Mis on meie definitsioon "valmis lahendusest"? ###
 Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning testija poolt kinnitatud, et täidetud ülesande funktsionaalsus vastab analüüsile.
+
+
+## Skoop ##
+
+### Iteratsioon 1 ###
+1. Kliendiga on jõutud ühisele arusaamale, mis kursuse jooksul valmib.
+2. Osade vaadete _mockup_'id on valmis
+3. Valmis on projektiplaan, esialgsed funktsionaalsed ja mittefunktsionaalsed nõuded ning osad use case'id.
+
