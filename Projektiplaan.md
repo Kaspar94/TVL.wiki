@@ -52,13 +52,15 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 5. Erakliendi andmete haldus
 6. Ärikliendi andmete vaade
 7. Ärikliendi andmete lisamise vaade
-8. Ärikliendi andmete muutmine
-9. Ärikliendi andmete filtreerimine
-10. Back-End äriklientide saatmise päring
-11. Tõlked EE, LV ja LT
-12. Eristada kliendi ja admin osapooled.
-13. Bug'ide parandused
-14. Numbrite valideerimine
+8. Ärikliendi andmete muutmine (kliendipoolne)
+9. Ärikliendi andmete muutmine (back-end)
+10. Ärikliendi andmete filtreerimine (kliendipoolne)
+11. Ärikliendi andmete filtreerimine (back-end)
+12. Back-End äriklientide saatmise päring
+13. Tõlked EE, LV ja LT
+14. Eristada kliendi ja admin osapooled.
+15. Bug'ide parandused
+16. Numbrite valideerimine
 
 ### Iteratsioon 3 (17.10.17- 13.11.17) ###
 1. Muudatuste nimekiri
