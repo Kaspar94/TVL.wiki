@@ -13,8 +13,8 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 # Projekti läbiviimiseks kasutatavad tehnoloogiad: #
 
 ### Üldine: ###
-* VCS: Github
-* CI: TBD
+* VCS: GitHub
+* CI: Jenkins
 
 ## Veebirakendus: ##
 ### Front-End ###
