@@ -2,3 +2,5 @@
 
 <a href="https://courses.cs.ut.ee/MTAT.03.138/2017_fall/uploads/Main/TagastusteVormistamiseLahendus.pdf">Projekti püstitus</a>
 
+
+<a href="https://github.com/Kaspar94/TVL/wiki/Projekti-visioon">Projekti visioon</a>
