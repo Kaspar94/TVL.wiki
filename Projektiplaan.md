@@ -58,6 +58,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 11. Tõlked EE, LV ja LT
 12. Eristada kliendi ja admin osapooled.
 13. Bug'ide parandused
+14. Numbrite valideerimine
 
 ### Iteratsioon 3 (17.10.17- 13.11.17) ###
 1. Muudatuste nimekiri
