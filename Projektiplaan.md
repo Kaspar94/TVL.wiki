@@ -40,4 +40,38 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 1. Kliendiga on jõutud ühisele arusaamale, mis kursuse jooksul valmib.
 2. Osade vaadete _mockup_'id on valmis
 3. Valmis on projektiplaan, esialgsed funktsionaalsed ja mittefunktsionaalsed nõuded ning osad use case'id.
+4. Template projekt on ülesse sätitud
+5. CI on ülesse sätitud
+6. Andmebaas on ülesse sätitud
 
+### Iteratsioon 2 ###
+1. Muudatuste nimekiri
+2. Kõik vajalikud mock-up'id
+3. Äriklientide andmemudel
+4. Erakliendi vaade andmete sisestamiseks
+5. Erakliendi andmete haldus
+6. Ärikliendi andmete vaade
+7. Ärikliendi andmete lisamise vaade
+8. Ärikliendi andmete muutmine
+9. Ärikliendi andmete filtreerimine
+10. Back-End äriklientide saatmise päring
+11. Tõlked EE, LV ja LT
+12. Eristada kliendi ja admin osapooled.
+13. Bug'ide parandused
+
+### Iteratsioon 3 ###
+1. Muudatuste nimekiri
+2. Automaattestid
+3. Äriklientide soovituse autocomplete
+4. Back-End äriklientide päringu optimiseerimine
+5. API päringu esialgne versioon
+6. Tõlked RU ja EN
+7. Back-End testid
+8. Bug'ide parandused
+9. Keele valiku seade
+
+### Iteratsioon 4 ### 
+1. Muudatuste nimekiri
+2. Võimalikud _nice-to-have_ funktsionaalsused
+3. Bug'ide parandused
+4. Omniva kodulehelt saab ligi veebirakendusele
