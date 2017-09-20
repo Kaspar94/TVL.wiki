@@ -3,7 +3,7 @@
 ## Rollid projektis ##
 * Agu-Art Annuk - Front-end arendaja
 * Cardo Kambla - Projektijuht, Front-end arendaja
-* Jaagup Kuhi - TBD
+* Jaagup Kuhi - Back-end arendaja
 * Kaspar Kliimask - TBD
 
 ## Suhtluskanalid ##
