@@ -4,7 +4,7 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 
 ### Kasutajaliidesele (kliendi) nõuded ###
 
-1. Väli 1. Klient saab valid ettevõtte kellele ta soovib saadetist tagastada. Rippmenüü (või pildiga ikoonid?). Kohustuslik.
+1. Väli 1. Klient saab valida ettevõtte kellele ta soovib saadetist tagastada. Rippmenüü (või pildiga ikoonid?). Kohustuslik.
 2. Väli 2. Klient valib saadetise üleandmise riigi. Kohustuslik. Rippmenüü.
 3. Väli 3. Klient sisestab oma nime. Kohustuslik.
 4. Väli 4. Klient sisestab oma mobiiltelefoni numbri (kohustuslik, kui e-mail on puudu või ei ole valiidne).
