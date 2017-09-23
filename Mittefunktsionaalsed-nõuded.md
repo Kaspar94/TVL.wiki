@@ -4,7 +4,7 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 ### Mittefunktsionaalsed nõuded ###
 
 1.	Saadetise üleandmise riik võiks olla defaultis täidetud selle riigiga, millise lehelt klient rakendusse saabus.
-2.	Vigade esinemisel kuvatakse kliendile loetavad “errorid”.
+2.	Vigade esinemisel kuvatakse kliendile loetavad veateated.
 3.	Andmete saatmise õnnestumise korral tuleb  kliendile kuvada sellekohane teavitus.
 4.	Rakendus on kasutatav veebis.
 5.	Rakendus peaks sisaldama Omniva sümboolikat ning kasutatud peaks olema Omniva värve ning fonte.
