@@ -1,7 +1,7 @@
 # Mittefunktsionaalsed nõuded #
 
 Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
-### Mittefunktsionaalsed nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a>###
+### Mittefunktsionaalsed nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
 
 1.	Saadetise üleandmise riik võiks olla defaultis täidetud selle riigiga, millise lehelt klient rakendusse saabus.
 2.	Vigade esinemisel kuvatakse kliendile loetavad veateated.
