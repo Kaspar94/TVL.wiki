@@ -38,4 +38,5 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 4. Kui klient on täitnud mobiiltelefoni numbri ja see valideerub, siis tuleb saadetavas XML-is saadetisele lisada lisateenus GN.
 5. Kui klient on täitnud e-maili aadressi ja see valideerub, siis tuleb saadetisele XML-is lisada lisateenus GM.
 6. Valideeruvad ainult Eesti, Läti ja Leedu mobiilinumbrid.
+7. Rakendus on kättesaadav kõigile kasutajatele Omniva veebilehelt.
 
