@@ -2,7 +2,7 @@
 
 Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 ### Mittefunktsionaalsed nõuded ###
-1. 	Rakendus on kättesaadav kõigile kasutajatele Omniva veebilehelt.
+1.      Saadetise üleandmise riik võiks olla defaultis täidetud selle riigiga, millise lehelt klient rakendusse saabus.
 2.	Vigade esinemisel kuvatakse kliendile loetavad “errorid”.
 3.	Andmete saatmise õnnestumise korral tuleb  kliendile kuvada sellekohane teavitus.
 4.	Rakendus on kasutatav veebis.
@@ -18,7 +18,7 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 
 ## Veebirakendus: ##
 ### Front-End ###
-* Angular 2
+* Angular 4
 * Bootstrap 4
 ### Back- End ###
 * Codeigniter
