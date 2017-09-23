@@ -6,6 +6,8 @@
 
 <a href="https://github.com/Kaspar94/TVL/wiki/Projektiplaan">Projektiplaan</a>
 
+<a href="https://docs.google.com/document/d/1sNVVqUFSCv9tAdmEsl8dLFeRrheP44QRhMVor50Cnaw/edit?usp=sharing">Use-case'id</a>
+
 ## Nõuded ##
 <a href="https://github.com/Kaspar94/TVL/wiki/Funktsionaalsed-nõuded">Funktsionaalsed nõuded</a>
 
