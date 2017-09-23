@@ -1,10 +1,18 @@
 # Projektiplaan #
 
 ## Rollid projektis ##
-* Agu-Art Annuk - Front-end arendaja
-* Cardo Kambla - Projektijuht, Front-end arendaja
-* Jaagup Kuhi - Back-end arendaja
-* Kaspar Kliimask - TBD
+* Agu-Art Annuk - Front-end arendaja, testija
+* Cardo Kambla - Projektijuht, Front-end arendaja, analüütik
+* Jaagup Kuhi - Back-end arendaja, testija
+* Kaspar Kliimask - Back-end arendaja
+
+### Rollide kirjeldus ###
+* Front-end arendaja - arendaja, kes vastutab kujundusliku ja veebi kliendipoolsete funktsionaalsuste realiseerimise eest
+* Back-end arendaja - arendaja, kes vastutab andmebaasi ja serveripoolse funktsionaalsuse realiseerimise eest
+* Testija - isik, kes kontrollib, kas täidetud ülesanne vastab nõuetele
+* Projektijuht - isik, kellel on ülevaade projekti seisundist, ning võtab vastu otsuseid vastavalt olukordadele
+* Analüütik - isik, kes analüüsib dokumentide nõudeid ja dokumenteerib neid vastavalt
+
 
 ## Suhtluskanalid ##
 
