@@ -12,3 +12,7 @@
 <a href="https://github.com/Kaspar94/TVL/wiki/Funktsionaalsed-nõuded">Funktsionaalsed nõuded</a>
 
 <a href="https://github.com/Kaspar94/TVL/wiki/Mittefunktsionaalsed-nõuded">Mittefunktsionaalsed nõuded</a>
+
+## Kohtumised kliendiga ##
+
+<a href="https://github.com/Kaspar94/TVL/wiki/esimene-kohtumine">Esimene kohtumine</a>
