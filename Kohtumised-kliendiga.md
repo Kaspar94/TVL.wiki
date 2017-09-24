@@ -1,4 +1,4 @@
-## Esimene kohtumine ## 13.09.2017
+## Esimene kohtumine 13.09.2017
 
 2 peamist kontaktisikut, kellega saab suhelda nii skype, kui ka meili teel jooksvalt.
 Edaspidised kliendiga suhtlused hakkavadki toimuma peamiselt skype ning meili teel.
