@@ -49,8 +49,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 2. Osade vaadete _mockup_'id on valmis
 3. Valmis on projektiplaan, esialgsed funktsionaalsed ja mittefunktsionaalsed nõuded ning osad use case'id.
 4. Template projekt on ülesse sätitud
-5. CI on ülesse sätitud
-6. Andmebaas on ülesse sätitud
+5. Andmebaas on ülesse sätitud
 
 ### Iteratsioon 2 (26.09.17-16.10.17) ###
 1. Muudatuste nimekiri
@@ -69,6 +68,7 @@ Valmis lahendus on lahendus, mille kõik nõuded vastavad analüüsile ning test
 14. Eristada kliendi ja admin osapooled.
 15. Bug'ide parandused
 16. Numbrite valideerimine
+17. CI on ülesse sätitud
 
 ### Iteratsioon 3 (17.10.17- 13.11.17) ###
 1. Muudatuste nimekiri
