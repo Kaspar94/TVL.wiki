@@ -2,7 +2,7 @@
 
 Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 
-### Kasutajaliidesele (kliendi) nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
+### 1. Kasutajaliidesele (kliendi) nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
 
 1. Väli 1. Klient saab valida ettevõtte, kellele ta soovib saadetist tagastada. Rippmenüü. Kohustuslik.
 2. Väli 2. Klient valib saadetise üleandmise riigi. Kohustuslik. Rippmenüü.
@@ -13,7 +13,7 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 7. Nupp 2. Klient saab teha uue saadetise samade andmetega (nupp on näha ainult juhul, kui eelmise saadetise andmete saatmine õnnestus).
 8. Nupp 3. Klient saab rakenduse sulgeda.
 
-### Süsteemi nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
+### 2. Süsteemi nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
 
 1. Iga valikus oleva (Omniva kliendi kellele kliendi klient saab tagatada) kliendi kohta on vaja hoida järgmisi andmeid:
 	* Kliendi AXAPTA kood
