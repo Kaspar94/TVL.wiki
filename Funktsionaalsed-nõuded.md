@@ -4,13 +4,13 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 
 ### 1. Kasutajaliidesele (kliendi) nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
 
-1. Väli 1. Klient saab valida ettevõtte, kellele ta soovib saadetist tagastada. Rippmenüü. Kohustuslik.
-2. Väli 2. Klient valib saadetise üleandmise riigi. Kohustuslik. Rippmenüü.
+1. Väli 1. Klient saab ettevõttete rippmenüüst valida, kellele ta soovib saadetist tagastada. Rippmenüü. Kohustuslik.
+2. Väli 2. Klient üleandmise riigi rippmenüüst saadetise üleandmise riigi. Kohustuslik. Rippmenüü.
 3. Väli 3. Klient sisestab oma nime. Kohustuslik.
 4. Väli 4. Klient sisestab oma mobiiltelefoni numbri (kohustuslik, kui e-mail on puudu või ei ole valiidne).
 5. Väli 5. Klient sisestab oma e-maili aadressi (kohustuslik, kui mobiil on puudu või ei ole valiidne).
 6. Nupp 1. Klient saab andmed salvestada ning saata.
-7. Nupp 2. Klient saab teha uue saadetise samade andmetega (nupp on näha ainult juhul, kui eelmise saadetise andmete saatmine õnnestus).
+7. Nupp 2. Klient saab teha uue saadetise samade andmetega peale õnnestunud paki tagastust ( õnnestunud paki tagastus on tagastus, kus süsteem on kõik vajalikud andmed ära valideerinud ja tagastanud sellekohase vastuse ) ( NB! nupp on näha ainult juhul, kui eelmise saadetise andmete saatmine õnnestus).
 8. Nupp 3. Klient saab rakenduse sulgeda.
 
 ### 2. Süsteemi nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
@@ -39,4 +39,4 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 5. Kui klient on täitnud e-maili aadressi ja see valideerub, siis tuleb saadetisele XML-is lisada lisateenus GM.
 6. Valideeruvad ainult Eesti, Läti ja Leedu mobiilinumbrid.
 7. Rakendus on kättesaadav kõigile kasutajatele Omniva veebilehelt.
-
+8. Rakenduse keelsus peaks olema seotud domeeniga millelt rakendusse sisenetakse.
