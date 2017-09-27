@@ -3,7 +3,7 @@
 Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 ### Mittefunktsionaalsed nõuded ( Viide: <a href="http://docdro.id/aiCX8pw">Nõuded</a> ) ###
 
-1.	
+1.	Rakenduse keelsus peaks olema seotud domeeniga millelt rakendusse sisenetakse.
 2.	Vigade esinemisel kuvatakse kliendile loetavad veateated.
 3.	Andmete saatmise õnnestumise korral tuleb  kliendile kuvada sellekohane teavitus.
 4.	Rakendus on veebirakendus.
