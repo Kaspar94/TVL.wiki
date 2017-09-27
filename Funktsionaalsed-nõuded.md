@@ -39,4 +39,4 @@ Kliendi poolt (Omniva) on saadetud TVL arendustiimile süsteemi nõuded.
 5. Kui klient on täitnud e-maili aadressi ja see valideerub, siis tuleb saadetisele XML-is lisada lisateenus GM.
 6. Valideeruvad ainult Eesti, Läti ja Leedu mobiilinumbrid.
 7. Rakendus on kättesaadav kõigile kasutajatele Omniva veebilehelt.
-8. Rakenduse keelsus peaks olema seotud domeeniga millelt rakendusse sisenetakse.
+8. Saadetise üleandmise riik võiks olla vaikimisi täidetud selle riigiga, kust klient rakendusse saabus.
