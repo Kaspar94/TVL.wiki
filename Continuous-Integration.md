@@ -10,4 +10,4 @@ Iga kord kui giti pushitakse commit (pilt 2), saab jenkins POST päringu (läbi 
 ## 4.
 ![](https://i.imgur.com/MgnD7HH.png)
 ## 5.
-![](https://i.imgur.com/UGGZSB6.png)
+![](https://i.imgur.com/EC4gw16.png)
