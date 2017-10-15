@@ -1,41 +1,42 @@
 ## Release 16.10.2017
 
-### New features
+### Uued _feature_'id
 
-* Added business clients management screen.
-  * Adding business client
-  * Updating business client
-  * Deleting business client, but no nice button, only back-end API endpoint
-  * Filtering business clients by AXAPTA, nimi, tänav, asula, riik fields
-* Parcel return screen
-* Login screen for clients management screen
+* Äriklientide haldus
+  * Äriklientide lisamine
+  * Äriklientide muutmine
+  * Äriklientide kustutamine, pole _front-end_is realiseeritud veel, _back-end_is on olemas
+  * Äriklientide filtreerimine AXAPTA, nimi, tänav, asula, riik väljadega
+* Tagastuse vormistamise lahenduse vaade
+* Sisselogimise vaade
+* Ärikliendid laetakse _back-end_ist sisse
 
-### Fixed bugs
+### Parandatud kalad
 
-* None
+* Ühtegi
 
-### Known bugs / Missing features
+### Teadaolevad kalad / Puudulikud _feature_id
 
-* "Tagasta toode" button doesn't send data to server and no XML is generated
-* Changing the language
-* Authentication unsecure over HTTP
-* Unauthorized users can see all business client fields by monitoring network
+* "Tagasta toode" nupp ei saa andmeid serverile ja XML ei genereerita
+* Keelevahetus ei tööta
+* Autentimine pole turvaline üle HTTP
+* Mittelubatud kasutajad saavad näha kõiki ärikliente _network_i monitoorimisega
 
-### 2nd iteration promises / reality
-1. Muudatuste nimekiri / done
-2. Kõik vajalikud mock-up'id / done
-3. Äriklientide andmemudel / not needed
-4. Erakliendi vaade andmete sisestamiseks / done
-5. Erakliendi andmete haldus / done
-6. Ärikliendi andmete vaade / done
-7. Ärikliendi andmete lisamise vaade / done
-8. Ärikliendi andmete muutmine (kliendipoolne) / done
-9. Ärikliendi andmete muutmine (back-end) / done
-10. Ärikliendi andmete filtreerimine (kliendipoolne) / done
-11. Ärikliendi andmete filtreerimine (back-end) / done
-12. Back-End äriklientide saatmise päring / done
-13. Tõlked EE, LV ja LT / EE is done, LV and LT is postponed to 3rd iteration
-14. Eristada kliendi ja admin osapooled. / temporarily done, will be changed in the future
-15. Bug'ide parandused / done
-16. Numbrite valideerimine / done
-17. CI on ülesse sätitud / done
+### 2.iteratsiooni lubadused / reaalsus
+1. Muudatuste nimekiri / tehtud
+2. Kõik vajalikud mock-up'id / tehtud
+3. Äriklientide andmemudel / pole vajalik
+4. Erakliendi vaade andmete sisestamiseks / tehtud
+5. Erakliendi andmete haldus / tehtud
+6. Ärikliendi andmete vaade / tehtud
+7. Ärikliendi andmete lisamise vaade / tehtud
+8. Ärikliendi andmete muutmine (kliendipoolne) / tehtud
+9. Ärikliendi andmete muutmine (back-end) / tehtud
+10. Ärikliendi andmete filtreerimine (kliendipoolne) / tehtud
+11. Ärikliendi andmete filtreerimine (back-end) / tehtud
+12. Back-End äriklientide saatmise päring / tehtud
+13. Tõlked EE, LV ja LT / EE on tehtud, LV ja LT on lükatud järgmisse iteratsiooni
+14. Eristada kliendi ja admin osapooled. / ajutiselt tehtud, muudab tulevikus
+15. Bug'ide parandused / tehtud
+16. Numbrite valideerimine / tehtud
+17. CI on ülesse sätitud / tehtud
