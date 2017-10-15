@@ -11,3 +11,4 @@
   * [[Continuous Integration]]
   * [[Mockups]]
   * [[Release notes]]
+  * [Ajakulud](https://docs.google.com/spreadsheets/d/1Jk_XNrJ3bOrLnY1OTScvOf44ZoqQT3z_YSbc13C3L-s/edit?usp=sharing)
