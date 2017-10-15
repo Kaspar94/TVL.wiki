@@ -10,5 +10,5 @@
 - **2. Iteratsioon**
   * [[Continuous Integration]]
   * [[Mockups]]
-  * [[Release notes]]
+  * [Release notes](https://github.com/Kaspar94/TVL/wiki/Release-notes#release-16102017)
   * [Ajakulud](https://docs.google.com/spreadsheets/d/1Jk_XNrJ3bOrLnY1OTScvOf44ZoqQT3z_YSbc13C3L-s/edit?usp=sharing)
