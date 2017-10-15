@@ -4,6 +4,6 @@
 
 ### Fixed bugs
 
--
+- None
 
 ### Known bugs
