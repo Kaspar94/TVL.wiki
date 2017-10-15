@@ -9,7 +9,7 @@
   * Äriklientide filtreerimine AXAPTA, nimi, tänav, asula, riik väljadega
 * Tagastuse vormistamise lahenduse vaade
 * Sisselogimise vaade
-* Ärikliendid laetakse _back-end_ist sisse
+* Ärikliendid laetakse _back-end_ ist sisse
 
 ### Parandatud kalad
 
@@ -20,7 +20,7 @@
 * "Tagasta toode" nupp ei saa andmeid serverile ja XML ei genereerita
 * Keelevahetus ei tööta
 * Autentimine pole turvaline üle HTTP
-* Mittelubatud kasutajad saavad näha kõiki ärikliente _network_i monitoorimisega
+* Mittelubatud kasutajad saavad näha kõiki ärikliente _network_ i monitoorimisega
 
 ### 2.iteratsiooni lubadused / reaalsus
 1. Muudatuste nimekiri / tehtud
