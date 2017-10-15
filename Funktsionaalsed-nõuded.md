@@ -9,8 +9,8 @@ Klient - saadetise tagastaja.
 Ettevõte - saadetise kättesaaja.
 
 **1. Saadetise tagastamise vorm peab antud järjekorras sisaldama välju:**
-   1. Ettevõte
-   2. Saadetise üleandmise riik
+   1. Saadetise üleandmise riik
+   2. Ettevõte
    3. Kliendi nimi
    4. Kliendi mobiilinumber
    5. Kliendi e-mail
