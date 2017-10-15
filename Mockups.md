@@ -1,14 +1,14 @@
 ### Toodete tagastamise vaade
-![toodete tagastamine](https://i.imgur.com/53ZpxrH.png)  
+![toodete tagastamine](https://i.imgur.com/wa8kUD2.png)  
 
 ### Toodete tagastamise õnnestumise vaade
-![toodete tagastamine - success](https://i.imgur.com/DM5MXTQ.png)  
+![toodete tagastamine - success](https://i.imgur.com/Zvg712Q.png)  
 
 ### Äriklientide haldamise vaade
-![äriklientide haldus](https://i.imgur.com/Ufzzeyq.png)  
+![äriklientide haldus](https://i.imgur.com/gTM5PCj.png)  
 
 ### Äriklientide lisamise vaade
-![äriklientide lisamine](https://i.imgur.com/YpOy6tk.png)  
+![äriklientide lisamine](https://i.imgur.com/h1ENbY7.png)  
 
 ### Äriklientide muutmise vaade
-![äriklientide muutmine](https://i.imgur.com/pU2mXGI.png)  
+![äriklientide muutmine](https://i.imgur.com/AYwCSkr.png)  
