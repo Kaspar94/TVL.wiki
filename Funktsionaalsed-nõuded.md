@@ -1,7 +1,5 @@
 # Funktsionaalsed nõuded
 
-[Use Case'id](https://docs.google.com/document/d/1sNVVqUFSCv9tAdmEsl8dLFeRrheP44QRhMVor50Cnaw/edit)
-
 Omniva tagastuse vormistamise lahenduse arendamiseks, vastavalt nõuete dokumendile - [tagastuslahenduse-nouded.docx](https://www.docdroid.net/aiCX8pw/tagastuslahenduse-nouded.docx) , on kehtestatud järgnevad funktsionaalsed nõuded:
 
 ## 1. Kasutajaliidese nõuded saadetise tagastamiseks
