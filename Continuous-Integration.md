@@ -1,5 +1,5 @@
 CI jaoks kasutame Jenkinsit (pilt 1).
-Iga kord kui giti pushitakse commit (pilt 2), saab jenkins POST päringu (läbi ngroki, kuna port 8081 suletud, pilt 3.), uuendab serveris faile ning teeb buildi (pilt 4), mille sisu on scriptis (pilt 5). 
+Iga kord kui giti pushitakse commit (pilt 2), saab jenkins POST päringu (läbi [ngrok](https://ngrok.com/) tunneli, kuna port 8081 suletud, pilt 3.), uuendab serveris faile ning teeb buildi (pilt 4), mille sisu on scriptis (pilt 5). 
 
 ## 1.
 ![](https://i.imgur.com/aLEtbeZ.png)
