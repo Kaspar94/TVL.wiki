@@ -22,8 +22,7 @@ Omniva tagastuse vormistamise lahenduse arendamiseks, vastavalt nõuete dokumend
 * Angular 4
 * Bootstrap 4
 ### Back- End ###
-* Codeigniter
-* SQLite (Andmebaas)
+* Node.js
 
 
 
