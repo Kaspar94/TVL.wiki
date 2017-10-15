@@ -1,28 +1,28 @@
 ## businessClient
-* **GET /businessClient** - Reads all businessClients
-  * Response body: JSON list of businessclients
-* **POST /businessClient** - Creates new businessClient
+* **GET /businessClient** - Loeb kõik ärikliendid
+  * Response body: JSON äriklientide massiiv
+* **POST /businessClient** - loob uue ärikliendi
   * Request
     * Header: `Authorization` tag at header with basic auth
     * Body: JSON object
-  * Response body: JSON of created businessClient
-* **GET /businessClient/<id>** - Reads one business client
-  * Response body: JSON of businessclient
-* **PUT /businessClient/<id>** - Updates businessClient
+  * Response body: JSON uue ärikliendi andmetega
+* **GET /businessClient/<id>** - Tagastab ühe ärikliendi
+  * Response body: JSON äriklient
+* **PUT /businessClient/<id>** - Uuendab äriklienti
   * Request
     * Header: `Authorization` tag at header with basic auth
-    * Body: JSON object
-  * Response body: JSON of updated businessClient
-* **DELETE /businessClient/<id>** - Deletes a businesClient
+    * Body: JSON äriklient
+  * Response body: JSON uuendatud äriklient
+* **DELETE /businessClient/<id>** - kustutab ärikliendi
   * Request
     * Header: `Authorization` tag at header with basic auth
   * Response body: `{"status": "success"}` or `{"status": "error", "cause": "id not found"}`
-* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Reads and filters businessClients
-  * Response body: JSON list of businessClients
+* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente
+  * Response body: JSON äriklientide massiiv
 
-# Other
+# Muud
 
-* **GET /login** - A way to check if username and password are correct
+* **GET /login** - Kontrollib kas kasutajanimi ja parool sobivad
   * Request
      * Header: `Authorization` tag at header with basic auth
-  * Response body: JSON with users id and username
+  * Response body: JSON kasutaja id ja kasutajanimega
