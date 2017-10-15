@@ -1,4 +1,4 @@
-## 1. kohtumine 13.09.2017
+## 1. kohtumine 13.09.2017 - 40 min
 
 2 peamist kontaktisikut, kellega saab suhelda nii skype, kui ka meili teel jooksvalt.
 Edaspidised kliendiga suhtlused hakkavadki toimuma peamiselt skype ning meili teel.
@@ -7,11 +7,11 @@ funktsionaalseid kui ka mittefunktsionaalseid nõudeid. Viisime kliendi kurssi e
 ning tegime kindlaks, et oleme projektist õigesti aru saanud. Rääkisime üle 
 tehnilised detailid, nõuded.
 
-## 2. kohtumine 28.09.2017
+## 2. kohtumine 28.09.2017 - 15 min
 
 
 
-## 3. kohtumine 09.10.2017
+## 3. kohtumine 09.10.2017 -  
 
 1. KUJUNDUS: Saadetise üleandmise riik peab enne saadetise kättesaajat olema
 2. Front-end funktsionaalsus: Vastavalt saadetise üleandmise riigile, näidata kliendile ainult saadetise kättesaajaid vastavalt kliendi saadetise üleandmise riigil (ehk vormi saadetise üleandmise riik =  ärikliendi saadetise üleandmise riik)
