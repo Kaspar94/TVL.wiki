@@ -15,7 +15,7 @@
 
 * Ühtegi
 
-### Teadaolevad kalad / Puudulikud _feature_id
+### Teadaolevad kalad / Puudulikud _feature_ id
 
 * "Tagasta toode" nupp ei saa andmeid serverile ja XML ei genereerita
 * Keelevahetus ei tööta
