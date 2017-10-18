@@ -13,11 +13,22 @@ tehnilised detailid, nõuded.
 
 ## 3. kohtumine 09.10.2017 -  
 
-1. KUJUNDUS: Saadetise üleandmise riik peab enne saadetise kättesaajat olema
-2. Front-end funktsionaalsus: Vastavalt saadetise üleandmise riigile, näidata kliendile ainult saadetise kättesaajaid vastavalt kliendi saadetise üleandmise riigil (ehk vormi saadetise üleandmise riik =  ärikliendi saadetise üleandmise riik)
-3. KUJUNDUS: Omniva logo rohkem vasakule, algaks tekstidega samast kohast
-4. Ei pea eraldi validaatoreid kirjutama, valideerib Omniva süsteemi päringute vastuste järgi
-5. Teha eraldi vaade õnnestunud tagastuse korral, et hoida kliente tagasta toote nuppu spämmimisest
-6. Back-end funktsionaalsus: luua xml fail vastavalt struktuurile (küsida Omniva'lt abi kui ei suuda luua õigesti) ja serveri vastu päringute saatmise osas ka
-7. Mida uurida? Kas on vaja väga palju conf'i muuta kui paneb teise serveri peale rakenduse
-8. Back-end: muudab andmeid ja saadab andmeid vastavalt front-end vajadusele
+* KUJUNDUS: Saadetise üleandmise riik peab enne saadetise kättesaajat olema
+* Front-end funktsionaalsus: Vastavalt saadetise üleandmise riigile, näidata kliendile ainult saadetise kättesaajaid vastavalt kliendi saadetise üleandmise riigil (ehk vormi saadetise üleandmise riik =  ärikliendi saadetise üleandmise riik)
+* KUJUNDUS: Omniva logo rohkem vasakule, algaks tekstidega samast kohast
+* Ei pea eraldi validaatoreid kirjutama, valideerib Omniva süsteemi päringute vastuste järgi
+* Teha eraldi vaade õnnestunud tagastuse korral, et hoida kliente tagasta toote nuppu spämmimisest
+* Back-end funktsionaalsus: luua xml fail vastavalt struktuurile (küsida Omniva'lt abi kui ei suuda luua õigesti) ja serveri vastu päringute saatmise osas ka
+* Mida uurida? Kas on vaja väga palju conf'i muuta kui paneb teise serveri peale rakenduse
+* Back-end: muudab andmeid ja saadab andmeid vastavalt front-end vajadusele
+
+## 4. kohtumine 16.10.2017 - 23 min
+
+* Keelte valiku menüü asukoht võib jääda samaks
+* Admini sisselogimise koha eraldi tõsta, nagu enne oli burgermenüü
+* Paigaldus: Ei oska hetkel rääkida, tuleb kaasata nende IT tüübi (server tehakse ka kindlaks (linux/windows))
+* Partnerkood, senderCD  testimiseks.
+* XMLis returnee aadress igal riigil eraldi, võib olla _hard coded_
+* Omniva veebisüsteemi urlid saadetakse
+* XMLis service code on see mis äriklientide juures juba on
+* Järgmine koosolek 1. november 13:00
