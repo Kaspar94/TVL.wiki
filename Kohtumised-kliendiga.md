@@ -22,7 +22,7 @@ tehnilised detailid, nõuded.
 * Mida uurida? Kas on vaja väga palju conf'i muuta kui paneb teise serveri peale rakenduse
 * Back-end: muudab andmeid ja saadab andmeid vastavalt front-end vajadusele
 
-## 4. kohtumine 16.10.2017 - 23 min
+## 4. kohtumine 18.10.2017 - 23 min
 
 * Keelte valiku menüü asukoht võib jääda samaks
 * Admini sisselogimise koha eraldi tõsta, nagu enne oli burgermenüü
