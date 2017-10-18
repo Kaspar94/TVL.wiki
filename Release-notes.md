@@ -5,7 +5,7 @@
 * Äriklientide haldus
   * Äriklientide lisamine
   * Äriklientide muutmine
-  * Äriklientide kustutamine, pole _front-end_is realiseeritud veel, _back-end_is on olemas
+  * Äriklientide kustutamine, pole _front-end_is realiseeritud veel, _back-end_ is on olemas
   * Äriklientide filtreerimine AXAPTA, nimi, tänav, asula, riik väljadega
 * Tagastuse vormistamise lahenduse vaade
 * Sisselogimise vaade
