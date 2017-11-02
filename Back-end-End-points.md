@@ -21,7 +21,7 @@
   * Response body: JSON äriklientide massiiv
 
 ## xmlController
-* **GET /returnCountries** - Loeb kõik ärikliendid
+* **GET /returnCountries** - Loetleb olemasolevad riigid
   * Response body: JSON olemasolevate riikide massiiv
 * **PUT /return/client** - Saadab andmed front-endist back-endi XML faili koostamiseks
   * Request
