@@ -20,6 +20,14 @@
 * **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente
   * Response body: JSON äriklientide massiiv
 
+## xmlController
+* **GET /returnCountries** - Loeb kõik ärikliendid
+  * Response body: JSON olemasolevate riikide massiiv
+* **PUT /return/client ** - Saadab andmed front-endist back-endi XML faili koostamiseks
+  * Request
+    * Body: Tagastuse andmed
+    * Response body: Boolean: True kui XML faili saatmine Omniva APIle onnestus, muidu False
+
 # Muud
 
 * **GET /login** - Kontrollib kas kasutajanimi ja parool sobivad
