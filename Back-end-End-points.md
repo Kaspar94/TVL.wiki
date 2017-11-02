@@ -23,7 +23,7 @@
 ## xmlController
 * **GET /returnCountries** - Loeb kõik ärikliendid
   * Response body: JSON olemasolevate riikide massiiv
-* **PUT /return/client ** - Saadab andmed front-endist back-endi XML faili koostamiseks
+* **PUT /return/client** - Saadab andmed front-endist back-endi XML faili koostamiseks
   * Request
     * Body: Tagastuse andmed
     * Response body: Boolean: True kui XML faili saatmine Omniva APIle onnestus, muidu False
