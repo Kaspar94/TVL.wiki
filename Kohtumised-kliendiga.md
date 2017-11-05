@@ -32,3 +32,13 @@ tehnilised detailid, nõuded.
 * Omniva veebisüsteemi urlid saadetakse
 * XMLis service code on see mis äriklientide juures juba on
 * Järgmine koosolek 1. november 13:00
+
+## 5. kohtumine 01.11.2017 - 20 min
+
+* näidatud keelevalik, burgermenüü, autocomplete
+* kui mobiilinumber tühi, siis xml'is vastava välja tühjaks jätta
+* ülessättiminine, tuleb ilmselt neil eraldi server
+* minimaalse ekraani resolutsiooni nõuded, uuritakse, saadetakse meili teel.
+* Üleandmise riik: kui uus riik lisatakse, siis ka toimiks.
+
+## 6. kohtumine 14.11.2017
