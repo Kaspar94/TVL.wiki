@@ -21,7 +21,7 @@
   * Request
     * Header: `Authorization` tag at header with basic auth
   * Response body: `{"status": "success"}` or `{"status": "error", "cause": "id not found"}`
-* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente, kui value ees on *, siis otsitakse valuet ka sõnede seest. Näiteks: /where?name=*omn tagastab ka Omniva EE, Omniva LT, TestOmNaa jne
+* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente, kui value ees on *, siis otsitakse valuet ka sõnede seest. Näiteks: `/where?name=*omn` tagastab ka Omniva EE, Omniva LT, TestOmNaa jne
   * Response body: JSON äriklientide massiiv
 
 ## xmlController
