@@ -1,6 +1,8 @@
 ## businessClient
 * **GET /businessClient** - Loeb kõik ärikliendid
   * Response body: JSON äriklientide massiiv
+* **GET /businessClient/l** - Loeb kõik ärikliendid, kuid ainult väljadega: id, name, deliveryCountry
+  * Response body: JSON äriklientide massiiv, väljadega: id, name, deliveryCountry
 * **POST /businessClient** - loob uue ärikliendi
   * Request
     * Header: `Authorization` tag at header with basic auth
@@ -8,6 +10,8 @@
   * Response body: JSON uue ärikliendi andmetega
 * **GET /businessClient/<id>** - Tagastab ühe ärikliendi
   * Response body: JSON äriklient
+* **GET /businessClient/l/<id>** - Tagastab ühe ärikliendi, kuid ainult väljadega: id, name, deliveryCountry
+  * Response body: JSON äriklient, väljadega: id, name, deliveryCountry
 * **PUT /businessClient/<id>** - Uuendab äriklienti
   * Request
     * Header: `Authorization` tag at header with basic auth
@@ -17,7 +21,7 @@
   * Request
     * Header: `Authorization` tag at header with basic auth
   * Response body: `{"status": "success"}` or `{"status": "error", "cause": "id not found"}`
-* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente
+* **GET /businessClient/where?<attribute1=value1[&attributeN=valueN]>** - Loeb ja filtreerib ärikliente, kui value ees on *, siis otsitakse valuet ka sõnede seest. Näiteks: /where?name=*omn tagastab ka Omniva EE, Omniva LT, TestOmNaa jne
   * Response body: JSON äriklientide massiiv
 
 ## xmlController
