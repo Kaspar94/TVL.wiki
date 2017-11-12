@@ -15,3 +15,4 @@
 - **3. Iteratsioon**
   * [[Automated tests]]
   * [Release notes](https://github.com/Kaspar94/TVL/wiki/Release-notes#release-13112017)
+  * [Skoop](https://docs.google.com/spreadsheets/d/1Jk_XNrJ3bOrLnY1OTScvOf44ZoqQT3z_YSbc13C3L-s/edit?usp=sharing)
