@@ -2,9 +2,25 @@
 
 ### Uued _feature_'id
 
+ * Tagastuse vormistus vaade
+   * Andmete põhjal koostatakse xml fail, ning saadetakse omniva infosüsteemile [#37](https://github.com/Kaspar94/TVL/issues/37), [#62](https://github.com/Kaspar94/TVL/issues/62)
+ * Keelte valik [#32](https://github.com/Kaspar94/TVL/issues/32)
+   * Leedu tõlked [#23](https://github.com/Kaspar94/TVL/issues/23)
+   * Läti tõlked [#22](https://github.com/Kaspar94/TVL/issues/22)
+   * Inglise tõlked [#21](https://github.com/Kaspar94/TVL/issues/21)
+   * Venekeelsed tõlked [#31] (https://github.com/Kaspar94/TVL/issues/31)
+ * Urlist määrata keel [http://193.40.11.151/?lang=ru](http://193.40.11.151/?lang=ru) [#50](https://github.com/Kaspar94/TVL/issues/50)
+ * Urlist üleandmise riik [http://193.40.11.151/?returnCountries=lt](http://193.40.11.151/?returnCountries=lt) [#49](https://github.com/Kaspar94/TVL/issues/49) 
+ * Ärikliendi nime kirjutades autocomplete [#28](https://github.com/Kaspar94/TVL/issues/28)
+ * Ärikliendi haldusesse mineku nupp tõstetud keelte menüüst eraldi menüüsse [#52](https://github.com/Kaspar94/TVL/issues/52)
+
 ### Parandatud kalad
 
+ * Vale login info sisestades näidatakse browseri basic auth login akent [#48](https://github.com/Kaspar94/TVL/issues/48)
+
 ### Teadaolevad kalad / Puudulikud _feature_ id
+
+ *
 
 ## Release 16.10.2017
 
