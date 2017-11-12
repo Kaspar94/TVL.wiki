@@ -33,7 +33,8 @@
 
 ### Teadaolevad kalad / Puudulikud _feature_ id
 
- * Ühtegi
+ * Autentimine pole turvaline üle HTTP
+ * Mittelubatud kasutajad saavad näha kõiki ärikliente network'i monitoorimisega
 
 ### Iteratsioon 3 lubadused / reaalsus ###
 1. Muudatuste nimekiri / tehtud
