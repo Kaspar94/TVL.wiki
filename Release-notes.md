@@ -32,14 +32,14 @@
 
 ### Uued _feature_'id
 
-* Äriklientide haldus
-  * Äriklientide lisamine
-  * Äriklientide muutmine
+* Äriklientide haldus [#12](https://github.com/Kaspar94/TVL/issues/12)
+  * Äriklientide lisamine [#13](https://github.com/Kaspar94/TVL/issues/13) [#14](https://github.com/Kaspar94/TVL/issues/14)
+  * Äriklientide muutmine [#16](https://github.com/Kaspar94/TVL/issues/16) [#15](https://github.com/Kaspar94/TVL/issues/15)
   * Äriklientide kustutamine, pole _front-end_is realiseeritud veel, _back-end_ is on olemas
   * Äriklientide filtreerimine AXAPTA, nimi, tänav, asula, riik väljadega
-* Tagastuse vormistamise lahenduse vaade
-* Sisselogimise vaade
-* Ärikliendid laetakse _back-end_ ist sisse
+* Tagastuse vormistamise lahenduse vaade [#10](https://github.com/Kaspar94/TVL/issues/10)
+* Sisselogimise vaade [#13](https://github.com/Kaspar94/TVL/issues/13)
+* Ärikliendid laetakse _back-end_ ist sisse [#19](https://github.com/Kaspar94/TVL/issues/19)
 
 ### Parandatud kalad
 
