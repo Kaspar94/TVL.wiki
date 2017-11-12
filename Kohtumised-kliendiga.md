@@ -40,5 +40,6 @@ tehnilised detailid, nõuded.
 * ülessättiminine, tuleb ilmselt neil eraldi server
 * minimaalse ekraani resolutsiooni nõuded, uuritakse, saadetakse meili teel.
 * Üleandmise riik: kui uus riik lisatakse, siis ka toimiks.
+* Teha variant, kus saaks laohooneid juurde lisada/ maha võtta ning süsteem muutuks vastavalt muudatustele
 
 ## 6. kohtumine 14.11.2017
