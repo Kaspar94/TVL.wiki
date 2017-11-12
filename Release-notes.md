@@ -15,7 +15,6 @@
  * Urlist üleandmise riik määratakse koos keelega [http://193.40.11.151/?lang=lt](http://193.40.11.151/?lang=lt), on üleandmise riik Läti [#49](https://github.com/Kaspar94/TVL/issues/49) 
  * Ärikliendi nime kirjutades autocomplete [#28](https://github.com/Kaspar94/TVL/issues/28)
  * Ärikliendi kustutamise nupp [#56](https://github.com/Kaspar94/TVL/issues/56)
- * 
 
 ### Muudatused
 
@@ -34,7 +33,7 @@
 
 ### Teadaolevad kalad / Puudulikud _feature_ id
 
- *
+ * Ühtegi
 
 # Release 16.10.2017
 
