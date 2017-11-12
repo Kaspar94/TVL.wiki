@@ -36,17 +36,6 @@
  * Autentimine pole turvaline üle HTTP
  * Mittelubatud kasutajad saavad näha kõiki ärikliente network'i monitoorimisega
 
-### Iteratsioon 3 lubadused / reaalsus ###
-1. Muudatuste nimekiri / tehtud
-2. Automaattestid / tehtud
-3. Äriklientide soovituse autocomplete / tehtud
-4. Back-End äriklientide päringu optimiseerimine / tehtud
-5. API päringu esialgne versioon / tehtud
-6. Tõlked RU ja EN / tehtud
-7. Back-End testid / tehtud
-8. Bug'ide parandused / tehtud
-9. Keele valiku seade / tehtud
-
 # Release 16.10.2017
 
 ### Uued _feature_'id
