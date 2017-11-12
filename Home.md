@@ -1,6 +1,7 @@
 # Tagastuste vormistamise lahendus (TVL) #
 
 [http://193.40.11.151/](http://193.40.11.151/)
+Jenkins: [http://71b6d0c1.ngrok.io/](http://71b6d0c1.ngrok.io/)
 
 **Test user:**
 * Username: admin
