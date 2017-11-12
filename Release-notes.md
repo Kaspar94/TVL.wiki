@@ -29,7 +29,7 @@
  * Vale login info sisestades näidatakse browseri basic auth login akent [#48](https://github.com/Kaspar94/TVL/issues/48)
  * Äriklientide valimine toimus indexi järgi, nüüd id järgi [#53](https://github.com/Kaspar94/TVL/issues/53)
  * Back-end filtreerimine liiga kitsas [#64](https://github.com/Kaspar94/TVL/issues/64)
- * 
+ * Ärikliendi haldusest tagasitulemisel vale pealkiri [#61](https://github.com/Kaspar94/TVL/issues/61)
 
 ### Teadaolevad kalad / Puudulikud _feature_ id
 
