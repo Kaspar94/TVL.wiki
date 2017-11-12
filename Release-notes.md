@@ -35,7 +35,7 @@
 
  * Ühtegi
 
-### Iteratsioon 3 (17.10.17- 13.11.17) ###
+### Iteratsioon 3 lubadused / reaalsus ###
 1. Muudatuste nimekiri / tehtud
 2. Automaattestid / tehtud
 3. Äriklientide soovituse autocomplete / tehtud
