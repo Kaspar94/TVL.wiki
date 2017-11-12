@@ -14,8 +14,15 @@
  * Urlist määrata keel [http://193.40.11.151/?lang=ru](http://193.40.11.151/?lang=ru) [#50](https://github.com/Kaspar94/TVL/issues/50)
  * Urlist üleandmise riik [http://193.40.11.151/?returnCountries=lt](http://193.40.11.151/?returnCountries=lt) [#49](https://github.com/Kaspar94/TVL/issues/49) 
  * Ärikliendi nime kirjutades autocomplete [#28](https://github.com/Kaspar94/TVL/issues/28)
+ * Ärikliendi kustutamise nupp [#56](https://github.com/Kaspar94/TVL/issues/56)
+ * 
+
+### Muudatused
+
  * Ärikliendi haldusesse mineku nupp tõstetud keelte menüüst eraldi menüüsse [#52](https://github.com/Kaspar94/TVL/issues/52)
  * Äriklientide halduses riikide valik list-view [#57](https://github.com/Kaspar94/TVL/issues/57)
+ * Ominva taustavärvi muutus `#F04E23` -> `#FF6319` [#55](https://github.com/Kaspar94/TVL/issues/55)
+ * Font muudetud [#54](https://github.com/Kaspar94/TVL/issues/54)
 
 ### Parandatud kalad
 
