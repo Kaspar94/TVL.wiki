@@ -35,6 +35,17 @@
 
  * Ühtegi
 
+### Iteratsioon 3 (17.10.17- 13.11.17) ###
+1. Muudatuste nimekiri / tehtud
+2. Automaattestid / tehtud
+3. Äriklientide soovituse autocomplete / tehtud
+4. Back-End äriklientide päringu optimiseerimine / tehtud
+5. API päringu esialgne versioon / tehtud
+6. Tõlked RU ja EN / tehtud
+7. Back-End testid / tehtud
+8. Bug'ide parandused / tehtud
+9. Keele valiku seade / tehtud
+
 # Release 16.10.2017
 
 ### Uued _feature_'id
