@@ -4,6 +4,8 @@
 
  * Tagastuse vormistus vaade
    * Andmete põhjal koostatakse xml fail, ning saadetakse omniva infosüsteemile [#37](https://github.com/Kaspar94/TVL/issues/37), [#62](https://github.com/Kaspar94/TVL/issues/62)
+   * Email valideeritakse [#65](https://github.com/Kaspar94/TVL/issues/65)
+   * Mobiilinumber valideeritakse [#66](https://github.com/Kaspar94/TVL/issues/66)
  * Keelte valik [#32](https://github.com/Kaspar94/TVL/issues/32)
    * Leedu tõlked [#23](https://github.com/Kaspar94/TVL/issues/23)
    * Läti tõlked [#22](https://github.com/Kaspar94/TVL/issues/22)
@@ -13,10 +15,14 @@
  * Urlist üleandmise riik [http://193.40.11.151/?returnCountries=lt](http://193.40.11.151/?returnCountries=lt) [#49](https://github.com/Kaspar94/TVL/issues/49) 
  * Ärikliendi nime kirjutades autocomplete [#28](https://github.com/Kaspar94/TVL/issues/28)
  * Ärikliendi haldusesse mineku nupp tõstetud keelte menüüst eraldi menüüsse [#52](https://github.com/Kaspar94/TVL/issues/52)
+ * Äriklientide halduses riikide valik list-view [#57](https://github.com/Kaspar94/TVL/issues/57)
 
 ### Parandatud kalad
 
  * Vale login info sisestades näidatakse browseri basic auth login akent [#48](https://github.com/Kaspar94/TVL/issues/48)
+ * Äriklientide valimine toimus indexi järgi, nüüd id järgi [#53](https://github.com/Kaspar94/TVL/issues/53)
+ * Back-end filtreerimine liiga kitsas [#64](https://github.com/Kaspar94/TVL/issues/64)
+ * 
 
 ### Teadaolevad kalad / Puudulikud _feature_ id
 
