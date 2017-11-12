@@ -12,7 +12,7 @@
    * Inglise tõlked [#21](https://github.com/Kaspar94/TVL/issues/21)
    * Venekeelsed tõlked [#31] (https://github.com/Kaspar94/TVL/issues/31)
  * Urlist määrata keel [http://193.40.11.151/?lang=ru](http://193.40.11.151/?lang=ru) [#50](https://github.com/Kaspar94/TVL/issues/50)
- * Urlist üleandmise riik [http://193.40.11.151/?returnCountries=lt](http://193.40.11.151/?returnCountries=lt) [#49](https://github.com/Kaspar94/TVL/issues/49) 
+ * Urlist üleandmise riik määratakse koos keelega [http://193.40.11.151/?lang=lt](http://193.40.11.151/?lang=lt), on üleandmise riik Läti [#49](https://github.com/Kaspar94/TVL/issues/49) 
  * Ärikliendi nime kirjutades autocomplete [#28](https://github.com/Kaspar94/TVL/issues/28)
  * Ärikliendi kustutamise nupp [#56](https://github.com/Kaspar94/TVL/issues/56)
  * 
