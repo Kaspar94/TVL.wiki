@@ -30,6 +30,7 @@
  * Äriklientide valimine toimus indexi järgi, nüüd id järgi [#53](https://github.com/Kaspar94/TVL/issues/53)
  * Back-end filtreerimine liiga kitsas [#64](https://github.com/Kaspar94/TVL/issues/64)
  * Ärikliendi haldusest tagasitulemisel vale pealkiri [#61](https://github.com/Kaspar94/TVL/issues/61)
+ * Eemaldada üleliigne businessClient'ite laadimine alguses [#67](https://github.com/Kaspar94/TVL/issues/67)
 
 ### Teadaolevad kalad / Puudulikud _feature_ id
 
