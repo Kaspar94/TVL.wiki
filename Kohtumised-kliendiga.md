@@ -43,3 +43,10 @@ tehnilised detailid, nõuded.
 * Teha variant, kus saaks laohooneid juurde lisada/ maha võtta ning süsteem muutuks vastavalt muudatustele
 
 ## 6. kohtumine 14.11.2017
+
+* järgmisi koosolekuid ei tule, kiired küsimused saab vastatud emaili või skype kaudu
+* ülespaneku jaoks oodatakse juhendit ( juhendi tegemise dokument tuleb Omniva poolt )
+* validaatoritele lisada juurde Läti ja Leedu erandi tähed
+* ärikliendi halduses lisada juurde prompt, mis küsiks kas kasutaja on kindel oma tegevustes
+* äriklient soovis teada, kelle intellektuaalomand hakkab see kood olema peale üleandmist ( tulevikus edasiarendamise või autoriõiguste tõttu ei tekiks probleeme )
+* ülespaneku ja testimisega hakkavad tegelema tiimist Back-End arendajad ehk siis Jaagup Kuhi ja Kaspar Kliimask
