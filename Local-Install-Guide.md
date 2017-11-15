@@ -1,6 +1,6 @@
 # Running application locally
 
-1. Download [Node](https://nodejs.org/en/) (LTS)
+1. Download [Node.js](https://nodejs.org/en/) (LTS)
 2. Clone git repository `git clone https://github.com/Kaspar94/TVL.git`
 3. Go to project folder `cd TVL`
 4. Install front-end dependencies `npm install`
