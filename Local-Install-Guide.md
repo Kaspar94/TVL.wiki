@@ -7,6 +7,6 @@
 5. Build front-end app `npm run build`
 6. Go to server folder `cd server`
 7. Install server dependencies `npm install`
-8. Create file `password.json` at `./TVL/server/api/data/`, and enter there `{"username" : "", "password" : ""}`. This is used by `xmlController` to authenticate itself at Omniva infosystems.
+8. Create file `password.json` at `./TVL/server/api/data/`, and fill it with `{"username" : "", "password" : ""}`. This is used by `xmlController` to authenticate itself at Omniva infosystems.
 8. Launch server `node server.js`
 9. Open browser and type `localhost`
