@@ -1,4 +1,4 @@
-## businessClient
+``## businessClient
 * **GET /businessClient** - Loeb kõik ärikliendid
   * Response body: JSON äriklientide massiiv
 * **GET /businessClient/l** - Loeb kõik ärikliendid, kuid ainult väljadega: id, name, deliveryCountry
