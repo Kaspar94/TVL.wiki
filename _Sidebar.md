@@ -1,6 +1,7 @@
 - **[[Home]]**
 - **[[Kohtumised kliendiga]]**
 - **[[Back end End points]]**
+- **[[Local Install Guide]]**
 - **1. Iteratsioon**
   * [[Projekti visioon]]
   * [[Funktsionaalsed nõuded]]
