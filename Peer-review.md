@@ -9,6 +9,8 @@ For example, some of the `service.ts` files are not located in `app/shared/servi
 
 There’s also an issue when “burger” menu appears for smaller screen sizes, the username and sign out button disappears.
 
+At `/juhtumid/<id>/seanss/seansi-lisamine` back button "Tagasi" leads to nowhere.
+
 ### Back-end
 
 * No design issues, antipatters or inefficient code found, but one minor thing that `ut.tvp.backend.controller.UserController` password recovery and activation email contain hardcoded ip address. E.g. `http://193.40.11.125/kinnita/%s/%s`
