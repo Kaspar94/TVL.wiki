@@ -66,4 +66,4 @@ Acceptance tests done according to iteration 2 and 3 release notes.
 * Kasutusjuht 3
    * Sama mis eelmistel. Kuid "Tagasi" nupp ei vii kuskile.
 
-* Release notes all "Omavalitsus saab lisada juhtumi.", Kasutusjuhtudes pole seda eraldi välja toodud. Ning `Kasutusjuht 1` all on `Kasutaja: koordinaator`.
+* Release notes all "Omavalitsus saab lisada juhtumi.", Kasutusjuhtudes pole seda eraldi välja toodud. Ning `Kasutusjuht 1` all on `Kasutaja: koordinaator`, aga sammude juures on omavalitsus välja toodud `(omavalitsus näeb enda poolt lisatud juhtumeid)`.
