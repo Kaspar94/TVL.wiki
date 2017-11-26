@@ -26,6 +26,7 @@ Pressing Save button second time:
 
     ERROR: duplicate key value violates unique constraint "case_pk"
         Detail: Key (id)=(1) already exists.
+    ...
 
 Pressing it third time works. And when repeating adding new case, everything works first time when pressing Save button
 
