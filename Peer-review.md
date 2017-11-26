@@ -11,6 +11,10 @@ There’s also an issue when “burger” menu appears for smaller screen sizes,
 
 ### Back-end
 
+* No design issues, antipatters or inefficient code found, but one minor detail is that `ut.tvp.backend.controller.UserController` password recovery and activation email contain hardcoded ip address. E.g. `http://193.40.11.125/kinnita/%s/%s`
+* Bugs:
+  * 
+
 ## Installation test
 As for the installation ease of use, everything was fairly easy to follow, but it doesn’t mean that there weren’t any issues involved.    
 
