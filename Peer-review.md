@@ -49,7 +49,7 @@ Acceptance tests done according to iteration 2 and 3 release notes.
 
 * Kasutusjuht 14
    * _Kasutaja jätab ühe neist, kas parooli või emaili, sisestamata ja vajutab nuppu "Logi sisse"_ - Vastatakse "Kasutajanimi või parool vale!", kuid Kasutusjuht 14 on kirjas, et siis peaks vastama, et vastavad lahtrid tühjad.
-   * _ Kui tegemist on esmakordse logimisega, kuvatakse kasutajale parooli muutmise ankeet, ..._ - Esmakordne logimine tekib siis kui emailil saadetud lingile minna?
+   * _Kui tegemist on esmakordse logimisega, kuvatakse kasutajale parooli muutmise ankeet, ..._ - Esmakordne logimine tekib siis kui emailil saadetud lingile minna?
 
 **Perelepitajad**
 
