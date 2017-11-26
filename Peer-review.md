@@ -59,4 +59,11 @@ Acceptance tests done according to iteration 2 and 3 release notes.
 
 **Juhtumid**
 
-* 
+* Kasutusjuht 1 
+   * _Trigger: Kasutaja vajutab “Tagasi” nupule, sisestamine on pooleli._ - Tagasi vajutades ei ilmu kontroll akent
+   * _Trigger: Kasutaja vajutab nupule “Salvesta”, mõned lahtrid on täitmata. - Täitmata lahtrite tõttu ei lõpetata andmete sisestamist ega kuvata perelepitajate nimekirja, vaid teatatakse kasutajale, et kõik lahtrid tuleb ära täita._ - Salvesta nupp on hoopis _disabled_
+
+* Kasutusjuht 3
+   * Sama mis eelmistel. Kuid "Tagasi" nupp ei vii kuskile.
+
+* Release notes all "Omavalitsus saab lisada juhtumi.", Kasutusjuhtudes pole seda eraldi välja toodud. Ning `Kasutusjuht 1` all on `Kasutaja: koordinaator`.
