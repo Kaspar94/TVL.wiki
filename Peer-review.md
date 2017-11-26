@@ -16,6 +16,7 @@ There’s also an issue when “burger” menu appears for smaller screen sizes,
 After following install instructions on Ubuntu 16.04 and doing`sudo -u backend psql tvp_db -f backend/scripts/add_initial_data.sql` command there is bug when adding new entries. If adding new "Juhtum", "Lepitaja" or "Seanss" to "Juhtum" without other seanses, then in backend terminal error pops up. After clicking add button multiple times, the request goes trough. After this adding new entry to that table works perfectly.
 
 For example when adding new "Juhtum" for the first time with initial data:
+
 Entering all fields correctly, pressing Save button first time:
 
     ERROR: duplicate key value violates unique constraint "pereliige_pk"
