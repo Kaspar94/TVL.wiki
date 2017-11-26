@@ -43,3 +43,20 @@ One more minor notice, line `sudo -u backend createdb tvp_db` should be inserted
 
 ## Acceptance test
 
+Acceptance tests done according to iteration 2 and 3 release notes.
+
+**Autentimine**
+
+* Kasutusjuht 14
+   * _Kasutaja jätab ühe neist, kas parooli või emaili, sisestamata ja vajutab nuppu "Logi sisse"_ - Vastatakse "Kasutajanimi või parool vale!", kuid Kasutusjuht 14 on kirjas, et siis peaks vastama, et vastavad lahtrid tühjad.
+   * _ Kui tegemist on esmakordse logimisega, kuvatakse kasutajale parooli muutmise ankeet, ..._ - Esmakordne logimine tekib siis kui emailil saadetud lingile minna?
+
+**Perelepitajad**
+
+* Kasutusjuht 2
+   * _Trigger: Kasutaja vajutab “Tagasi” nupule, sisestamine on pooleli._ - Tagasi vajutades ei ilmu kontroll akent
+   * _Trigger: Kasutaja vajutab nupule “Salvesta”, mõned lahtrid on täitmata. - Täitmata lahtrite tõttu ei lõpetata andmete sisestamist ega kuvata perelepitajate nimekirja, vaid teatatakse kasutajale, et kõik lahtrid tuleb ära täita._ - Salvesta nupp on hoopis _disabled_
+
+**Juhtumid**
+
+* 
