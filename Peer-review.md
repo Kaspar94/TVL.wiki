@@ -13,7 +13,7 @@ There’s also an issue when “burger” menu appears for smaller screen sizes,
 
 * No design issues, antipatters or inefficient code found, but one minor thing that `ut.tvp.backend.controller.UserController` password recovery and activation email contain hardcoded ip address. E.g. `http://193.40.11.125/kinnita/%s/%s`
 * Bugs:
-  * 
+  * After following install instructions on Ubuntu 16.04 and doing`sudo -u backend psql tvp_db -f backend/scripts/add_initial_data.sql` command there is bug when adding new entries. If adding new "Juhtum", "Lepitaja" or "Seanss" to "Juhtum" without other seanses, then in backend terminal error pops up, e.g. adding new "Juhtum" `ERROR 2915 --- [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "pereliige_pk"`. After clicking add button multiple times, the request goes trough. After this adding new entry to that table works perfectly.
 
 ## Installation test
 As for the installation ease of use, everything was fairly easy to follow, but it doesn’t mean that there weren’t any issues involved.    
