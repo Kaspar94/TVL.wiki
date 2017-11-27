@@ -3,14 +3,15 @@
 
 ## Code review
 ### Front-end
-First of all, there is no such thing as AngularJS 4 as it says in the project's README.md file.<br>
-Secondly, the folder hierarchy uses two languages, should stick with one.<br>
-Thirdly, I can see that you use JHipster but you have not removed all the unnecessary files.<br>
-Fourthly, there are many translations files and none of them are used inside the project. It is not good practice to hard-code all your translations.<br>
-Fifthly, polyfills are not activated, that can create projects with Internet Explorer.<br>
-Sixthly, I saw no clear building instructions for building it locally.<br>
-Last but not least, the responses you make with the back-end, the only time you use Basic Authentication is for logging in. You should also use Basic Authentication for every request that comes after logging in. Otherwise, the data can be accessed really easily.
-
+* There is no such thing as AngularJS 4 as it says in the project's README.md file.<br>
+* The folder hierarchy uses two languages, should stick with one.<br>
+* I can see that you use JHipster but you have not removed all the unnecessary files.<br>
+* There are many translations files and none of them are used inside the project. It is not good practice to hard-code all your translations.<br>
+* Polyfills are not activated, that can create projects with Internet Explorer.<br>
+* I saw no clear building instructions for building it locally.<br>
+* The responses you make with the back-end, the only time you use Basic Authentication is for logging in. You should also use Basic Authentication for every request that comes after logging in. Otherwise, the data can be accessed really easily.
+* Why do you export login service from that folder if you could just put the login service in the same folder?
+ Services can be called from any place you know. https://i.imgur.com/9zKSTUO.png
 There’s also an issue when “burger” menu appears for smaller screen sizes, the username and sign out button disappears.
 
 At `/juhtumid/<id>/seanss/seansi-lisamine` back button "Tagasi" leads to nowhere.
@@ -76,3 +77,9 @@ Acceptance tests were done according to iteration 2 and 3 release notes.
 Notes about the code:
 * When adding a 'Juhtum', and the description field is filled. Then it does not allow to add a new description, neither does it tell you if something is wrong. https://i.imgur.com/CezJDIS.png
 * The date choosing option should be formatted differently because, in the EU, people do not use mm/dd/yyyy system.
+* You are making too many requests when going to different tabs. Also, some of your requests are returning a failure. https://i.imgur.com/gil2jiq.png
+* You can hold variables inside service classes and import them from there, don't make a request every time a tab is pressed.
+
+
+## Conclusion
+There is still a lot to do with this project and because it has so much functionality, it should be done as soon as possible. Currently, there are many flaws in the code and the user-friendliness could be improved a lot. It seems that the code has been written lazily and there hasn't been a lot of attention to checking for flaws.
