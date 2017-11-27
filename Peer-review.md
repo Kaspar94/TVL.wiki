@@ -19,7 +19,7 @@ At `/juhtumid/<id>/seanss/seansi-lisamine` back button "Tagasi" leads to nowhere
 
 * No design issues, antipatters or inefficient code found, but one minor thing that `ut.tvp.backend.controller.UserController` password recovery and activation email contain hardcoded ip address. E.g. `http://193.40.11.125/kinnita/%s/%s`
 * Bugs:
-After following install instructions on Ubuntu 16.04 and doing`sudo -u backend psql tvp_db -f backend/scripts/add_initial_data.sql` command there is bug when adding new entries. If adding new "Juhtum", "Lepitaja" or "Seanss" to "Juhtum" without other seanses, then in backend terminal error pops up. After clicking add button multiple times, the request goes trough. After this adding new entry to that table works perfectly.
+After following install instructions on Ubuntu 16.04 and doing`sudo -u backend psql tvp_db -f backend/scripts/add_initial_data.sql` command there is a bug when adding new entries. If adding new "Juhtum", "Lepitaja" or "Seanss" to "Juhtum" without other seanses, then in backend terminal error pops up. After clicking add button multiple times, the request goes through. After this adding new entry to that table works perfectly.
 
 For example when adding new "Juhtum" for the first time with initial data:
 
@@ -47,7 +47,7 @@ One more minor notice, line `sudo -u backend createdb tvp_db` should be inserted
 
 ## Acceptance test
 
-Acceptance tests done according to iteration 2 and 3 release notes.
+Acceptance tests were done according to iteration 2 and 3 release notes.
 
 **Autentimine**
 
@@ -71,3 +71,8 @@ Acceptance tests done according to iteration 2 and 3 release notes.
    * Sama mis eelmistel. Kuid "Tagasi" nupp ei vii kuskile.
 
 * Release notes all "Omavalitsus saab lisada juhtumi.", Kasutusjuhtudes pole seda eraldi välja toodud. Ning `Kasutusjuht 1` all on `Kasutaja: koordinaator`, aga sammude juures on omavalitsus välja toodud `(omavalitsus näeb enda poolt lisatud juhtumeid)`.
+
+
+Notes about the code:
+* When adding a 'Juhtum', and the description field is filled. Then it does not allow to add a new description, neither does it tell you if something is wrong. https://i.imgur.com/CezJDIS.png
+* The date choosing option should be formatted differently because, in the EU, people do not use mm/dd/yyyy system.
