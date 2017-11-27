@@ -3,12 +3,12 @@
 
 ## Code review
 ### Front-end
-First of all, there is no such thing as AngularJS 4 as it says in the project's README.md file.
-Secondly, the folder hierarchy uses two languages, should stick with one.
-Thirdly, I can see that you use JHipster but you have not removed all the unnecessary files.
-Fourthly, there are many translations files and none of them are used inside the project. It is not good practice to hard-code all your translations.
-Fifthly, polyfills are not activated, that can create projects with Internet Explorer.
-Sixthly, I saw no clear building instructions for building it locally.
+First of all, there is no such thing as AngularJS 4 as it says in the project's README.md file.<br>
+Secondly, the folder hierarchy uses two languages, should stick with one.<br>
+Thirdly, I can see that you use JHipster but you have not removed all the unnecessary files.<br>
+Fourthly, there are many translations files and none of them are used inside the project. It is not good practice to hard-code all your translations.<br>
+Fifthly, polyfills are not activated, that can create projects with Internet Explorer.<br>
+Sixthly, I saw no clear building instructions for building it locally.<br>
 Last but not least, the responses you make with the back-end, the only time you use Basic Authentication is for logging in. You should also use Basic Authentication for every request that comes after logging in. Otherwise, the data can be accessed really easily.
 
 There’s also an issue when “burger” menu appears for smaller screen sizes, the username and sign out button disappears.
