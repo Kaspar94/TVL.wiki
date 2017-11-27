@@ -3,9 +3,13 @@
 
 ## Code review
 ### Front-end
-At first glance, everything seems nice and tidy. However, there can still be some minor issues found.   
-
-For example, some of the `service.ts` files are not located in `app/shared/services` folder when it would seem logical that they were there. In `login.component.ts`, LoginService is imported from `app/shared/services` and from there it is routed back to `app/login` folder where the actual `login.service.ts` is located. It seems that `login.service.ts` file would be better off where all the other `service.ts` files are. Same goes for `juhtumid.service.ts` file.   
+First of all, there is no such thing as AngularJS 4 as it says in the project's README.md file.
+Secondly, the folder hierarchy uses two languages, should stick with one.
+Thirdly, I can see that you use JHipster but you have not removed all the unnecessary files.
+Fourthly, there are many translations files and none of them are used inside the project. It is not good practice to hard-code all your translations.
+Fifthly, polyfills are not activated, that can create projects with Internet Explorer.
+Sixthly, I saw no clear building instructions for building it locally.
+Last but not least, the responses you make with the back-end, the only time you use Basic Authentication is for logging in. You should also use Basic Authentication for every request that comes after logging in. Otherwise, the data can be accessed really easily.
 
 There’s also an issue when “burger” menu appears for smaller screen sizes, the username and sign out button disappears.
 
