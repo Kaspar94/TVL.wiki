@@ -13,3 +13,11 @@ ei kasutata kuskil." - [#63](https://github.com/Kaspar94/TVL/issues/63)
 8. "https://github.com/Kaspar94/TVL/blob/iteration3/server/api/controllers/xmlController.js#L79 saada 400/500, aga mitte 404
 Pigem 500 https://github.com/Kaspar94/TVL/blob/iteration3/server/api/controllers/xmlController.js#L151" - [#83](https://github.com/Kaspar94/TVL/issues/83)
 9. "Nupud ei näe nuppude moodi välja: hiir ei muutu. Lisaksin selle jaoks lihtsa klassi css’i, mis muudab kursori sobivaks." - [#63](https://github.com/Kaspar94/TVL/issues/63)
+
+## Acceptance test
+1. "TVL-UC5 - Kasutaja tagastab uue paki - Kasutusjuht pole hetkel täiesti töökorras, sest nagu kirjas punktis 2, süsteem viib küll tagasi lehele, kuid väljad pole täidetud eelnevalt sisestatud andmetega. Sellist bug’i pole ka kusagil mainitud. " - Võetud arvesse [#77](https://github.com/Kaspar94/TVL/issues/77)
+2. "TVL-UC1 - Tagastuse vormistamine, TVL-EV2 erandvoog, punkt b - “Süsteem annab kasutajale teada, et e-mail/mobiilinumber on sisestamata.” - Hetkel annab süsteem kasutajale teada, “Ebaõnnestus! Mobiilinumber ei vasta nõutele.”, mis peaks hoopis tulema TVL-EV4 erandvoo raames." - Võetud arvesse [#78](https://github.com/Kaspar94/TVL/issues/78)
+3. "TVL-UC2 - Kasutaja siseneb äriklientide haldusesse, erandvoog TVL-EV1, punkt f - “Süsteem annab kasutajale teada, et sisenemisandmed on valed.” - Süsteem ei anna kasutajale midagi teada." - Võetud arvesse [#79](https://github.com/Kaspar94/TVL/issues/79)
+4. "TVL-UC3 - Kasutaja muudab ärikliendi andmeid - Põhivoog ütleb, et muutmise protsessi läbimisel tuleb vajutada 3 korda “Muuda” nuppu, kuid tegelikult tuleb vajutada 2 korda. Üks kord nimekirjas ja teine kord muudatuste salvestamiseks. " - Võetud arvesse [#79](https://github.com/Kaspar94/TVL/issues/79) 
+5. "TVL-UC3 - Kasutaja muudab ärikliendi andmeid - Erandvoog TVL-EV1 alusel risti vajutamisel väljade muutmise järel, taastab süsteem eelnevad andmed, kuid hetkel muudetakse andmed siiski, vaatamata sellele, et ei vajutata “Muuda” nuppu, et muudatused salvestada. (vaata bugi 1)" - Võetud arvesse [#80](https://github.com/Kaspar94/TVL/issues/80)
+6. "Ülejäänud nõuded on korralikult täidetud." - Super!
