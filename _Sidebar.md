@@ -20,3 +20,4 @@
 - **[[Peer review]]**
 - **[[Peer review Response]]**
 - **4. Iteratsioon**
+  * [Release notes](https://github.com/Kaspar94/TVL/wiki/Release-notes#release-11122017)
