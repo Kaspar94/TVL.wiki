@@ -1,3 +1,11 @@
+# Release 11.12.2017
+
+### Uued _feature_'id
+
+### Muudatused
+
+### Parandatud kalad
+
 # Release 13.11.2017
 
 ### Uued _feature_'id
