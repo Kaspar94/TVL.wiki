@@ -23,3 +23,4 @@
   * [Release notes](https://github.com/Kaspar94/TVL/wiki/Release-notes#release-11122017)
   * [Internal accceptance testing](https://docs.google.com/spreadsheets/d/1O-WjRKgXwi2EvEZCL3ub0TjbeKaIjXP0yt31yEv_KIA/edit?usp=sharing)
   * [Manual](https://docs.google.com/document/d/1489TDJBvDBAZWvpk4rNomsg-zlUw0NH-uMfw5wkASls/edit?usp=sharing)
+  * [[Jõudlustestid]]
