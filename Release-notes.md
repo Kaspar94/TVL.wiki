@@ -3,12 +3,20 @@
 ### Uued _feature_'id
  * Filtrite kastile on lisatud fikseeritud valik riikid osas [#86](https://github.com/Kaspar94/TVL/issues/86)
  * Võimalus HTTPS'ile pealepanekuks(kui sertifikaadid ja võti olemas) [#70](https://github.com/Kaspar94/TVL/issues/70)
+ * Äriklientide halduses on muutmise/lisamise jaoks lisatud sulgemisnupp vormidele [#81](https://github.com/Kaspar94/TVL/issues/81)
+ * Küsitakse kinnitust iga kriitilisema operatsiooni kohta [#68](https://github.com/Kaspar94/TVL/issues/68)
 ### Muudatused
  * Modaalaknaid saab sulgeda nüüd "ESC" nupuga lisaks.[#88](https://github.com/Kaspar94/TVL/issues/88)
  * Tühja ärikliendi filtreerimise puhul kuvatakse teksti [#87](https://github.com/Kaspar94/TVL/issues/87)
+ * Rakendus töötab nüüd ka Internet Explorer'is [#73](https://github.com/Kaspar94/TVL/issues/73)
+ * Optimiseeritud päringu maht tavakasutajale [#71](https://github.com/Kaspar94/TVL/issues/71)
+ * Väiksemate seadmete jaoks korrastatud vorm [#76](https://github.com/Kaspar94/TVL/issues/76)
 ### Parandatud kalad
  * Mitte-ASCII tähtedega probleem [#84](https://github.com/Kaspar94/TVL/issues/84)
-
+ * Andmete muutmine taustal eemaldatud [#80](https://github.com/Kaspar94/TVL/issues/80)
+ * Kasutajale teadatakse ebaõnnestunud sisselogimise puhul [#78](https://github.com/Kaspar94/TVL/issues/78)
+ * Vormilt tagasitulles jätaks info meelde [#77](https://github.com/Kaspar94/TVL/issues/77)
+ * Muutmisvorm ühtlustatud teiste vormidega [#74](https://github.com/Kaspar94/TVL/issues/74)
 # Release 13.11.2017
 
 ### Uued _feature_'id
