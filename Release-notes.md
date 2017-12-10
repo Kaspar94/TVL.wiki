@@ -1,10 +1,13 @@
 # Release 11.12.2017
 
 ### Uued _feature_'id
-
+ * Filtrite kastile on lisatud fikseeritud valik riikid osas [#86](https://github.com/Kaspar94/TVL/issues/86)
+ * Võimalus HTTPS'ile pealepanekuks(kui sertifikaadid ja võti olemas) [#70](https://github.com/Kaspar94/TVL/issues/70)
 ### Muudatused
-
+ * Modaalaknaid saab sulgeda nüüd "ESC" nupuga lisaks.[#88](https://github.com/Kaspar94/TVL/issues/88)
+ * Tühja ärikliendi filtreerimise puhul kuvatakse teksti [#87](https://github.com/Kaspar94/TVL/issues/87)
 ### Parandatud kalad
+ * Mitte-ASCII tähtedega probleem [#84](https://github.com/Kaspar94/TVL/issues/84)
 
 # Release 13.11.2017
 
