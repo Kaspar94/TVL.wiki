@@ -14,4 +14,4 @@ Because there seemed to be a lot of functionality made for the administrating pa
 1. There wasn't any face to face meetups with the team (except the mentor meetups) and all the developing was done through social media. 
 2. There was no proof of concept on the frameworks we developed and the client's problem. Fortunately, the client understood if we had to make changes in favor of the product getting developed.
 
-The product that was made during the project will continue to be developed. As much as we know, they want to add a telephone number field to the business client. 
+The product that was made during the project will continue to be developed. As much as we know, they want to add a telephone number field to the business client and also change the translations of strings as they want. 
