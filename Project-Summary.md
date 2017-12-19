@@ -1,10 +1,10 @@
 The projects progressed very well throughout the semester. Each iteration there was major improvements to the product. 
 
 There are many reasons, why the project went well.
-Firstly, we tried to collect as much feedback from the client as we could. With the feedback, we implemented it to the product and showed the result to the client. 
-Secondly, every problem we had, was made into an issue in GitHub, even if it was not a big problem. It helped to keep track of our progress really well.
-Thirdly, by the end of the 2nd iteration, the product was at that point in development, where there had to be made less major fixes and focus more on the user experience. 
-Fourthly, the team was well prepared for the project, each member knew the basics on developing web application and that made communication between the team members easier because we were on the same level while communicating.
+1. We tried to collect as much feedback from the client as we could. With the feedback, we implemented it to the product and showed the result to the client. 
+2. Every problem we had, was made into an issue in GitHub, even if it was not a big problem. It helped to keep track of our progress really well.
+3. By the end of the 2nd iteration, the product was at that point in development, where there had to be made less major fixes and focus more on the user experience. 
+4. The team was well prepared for the project, each member knew the basics on developing web application and that made communication between the team members easier because we were on the same level while communicating.
 
 There were also some things we could have done differently to help the progress of the project. 
 We did not have any face to face meetups with the team (except the mentor meetups) and all the developing was done through social media. 
